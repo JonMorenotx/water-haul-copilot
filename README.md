@@ -9,7 +9,7 @@ A Python command-line tool for small operators, pumpers, water haulers' dispatch
 
 > All data in this repo is synthetic. "Example Lease A", "Example SWD 1" and every number are made up.
 
-Companion to [pumper-copilot](https://github.com/JonMorenotx/pumper-copilot), which turns pumper notes into the gauge sheets this tool reads.
+Companion to [pumper-copilot](https://github.com/JonMorenotx/pumper-copilot), which turns pumper notes into the gauge sheets this tool reads, and [run-ticket-copilot](https://github.com/JonMorenotx/run-ticket-copilot), which checks crude oil run tickets against tank gauges and a purchaser statement.
 
 ## The problem
 
