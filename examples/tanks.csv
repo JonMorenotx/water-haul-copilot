@@ -1,0 +1,8 @@
+# Synthetic example. Water tanks only. capacity_bbl and height_ft come from your tank strapping.
+lease,tank,capacity_bbl,height_ft,route,haul_pct
+Example Lease A,WT,300,15,Route North,
+Example Lease B,WT1,400,20,Route North,
+Example Lease B,WT2,400,20,Route North,
+Example Lease C,WT,210,15,Route South,
+Example Lease D,WT,300,15,Route South,
+Example Lease E,WT,400,20,Route South,

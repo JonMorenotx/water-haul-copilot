@@ -1,0 +1,10 @@
+# Synthetic example receipts from the disposal wells.
+ticket,date,swd,bbl,note
+7001,2026-12-02,Example SWD 1,130,
+7002,2026-12-03,Example SWD 2,130,
+7002,2026-12-03,Example SWD 2,130,
+7003,2026-12-03,Example SWD 1,118,
+7005,2026-12-04,Example SWD 2,165,
+7006,2026-12-05,Example SWD 1,120,
+7007,2026-12-05,Example SWD 2,120,
+7099,2026-12-05,Example SWD 1,130,

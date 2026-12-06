@@ -1,0 +1,10 @@
+ticket,date,lease,tank,bbl,swd,truck,note
+7001,2026-12-02,Example Lease A,WT,130,Example SWD 1,12,
+7001,2026-12-02,Example Lease A,WT,130,Example SWD 1,,office wanted a second copy
+7002,2026-12-03,Example Lease C,WT,130,Example SWD 2,14,
+7003,2026-12-03,Example Lease D,WT,130,Example SWD 1,,
+7005,2026-12-04,Example Lease E,WT,165,Example SWD 2,15,filled her up
+7004,2026-12-05,Example Lease B,WT1,130,Example SWD 1,,
+7006,2026-12-05,Example Lease E,WT,120,Example SWD 2,,
+7007,2026-12-05,Example Lease E,WT,120,Example SWD 2,,
+,,,,,,,call the dispatcher about the road on the east side

@@ -1,0 +1,27 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: CLI smoke test (offline, no API key)
+        run: |
+          water-haul-copilot forecast examples/gauge_history.csv --tanks examples/tanks.csv --next-pickup "2026-12-08 07:00"
+          water-haul-copilot loads examples/gauge_history.csv --tanks examples/tanks.csv --out-dir /tmp/dispatch
+          water-haul-copilot match examples/tickets.csv examples/swd_receipts.csv --gauges examples/gauge_history.csv --tanks examples/tanks.csv --out-dir /tmp/report

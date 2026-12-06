@@ -1,0 +1,12 @@
+severity,check,ticket,date,lease,tank,detail
+high,duplicate_ticket,7001,2026-12-02,Example Lease A,WT,ticket listed more than once (same volume: 130 and 130 bbl); don't pay twice
+high,duplicate_receipt,7002,2026-12-03,,,"SWD receipt for this ticket appears twice (Example SWD 2, 130 and 130 bbl); disposal may be billed twice"
+high,volume_mismatch,7003,2026-12-03,Example Lease D,WT,"ticket 130 bbl vs SWD receipt 118 bbl at Example SWD 1 (-12.0 bbl, allowed 3.9)"
+high,over_capacity,7005,2026-12-04,Example Lease E,WT,"ticket says 165 bbl, more than a 130 bbl truck holds; check the ticket or the truck size"
+high,missing_receipt,7004,2026-12-05,Example Lease B,WT1,no SWD receipt for 130 bbl sent to Example SWD 1
+medium,drop_mismatch,7002,2026-12-03,Example Lease C,WT,ticket(s) total 130 bbl but WT fell 100.8 bbl (allowed 13.0); fall plus estimated production
+medium,drop_no_ticket,,2026-12-04,Example Lease B,WT2,WT2 fell 100 bbl with no haul ticket logged
+medium,ticket_no_drop,7004,2026-12-05,Example Lease B,WT1,ticket(s) total 130 bbl but no matching fall in the WT1 gauges around that date
+medium,swd_mismatch,7006,2026-12-05,Example Lease E,WT,ticket says Example SWD 2; receipt is from Example SWD 1
+medium,possible_duplicate,7007,2026-12-05,Example Lease E,WT,"same lease, tank, date and volume as ticket 7006; check it isn't a re-keyed duplicate"
+medium,orphan_receipt,7099,2026-12-05,,,"SWD receipt (Example SWD 1, 130 bbl) has no matching haul ticket"

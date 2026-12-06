@@ -1,0 +1,26 @@
+date,lease,record,tank,well,kind,feet,inches,value,unit,ticket,note
+2026-12-01,Example Lease A,tank,T1,,oil,6,0,,ft-in,,
+2026-12-01,Example Lease A,tank,T2,,oil,9,6,,ft-in,,
+2026-12-01,Example Lease A,tank,WT,,water,4,0,,ft-in,,
+2026-12-01,Example Lease A,pressure,,,casing,,,120,psi,,
+2026-12-01,Example Lease A,well_down,,3,,,,,,,down
+2026-12-01,Example Lease A,issue,,,,,,,,,pump jack belt squealing
+2026-12-02,Example Lease A,tank,T1,,oil,6,3,,ft-in,,
+2026-12-02,Example Lease A,tank,T2,,oil,9,9,,ft-in,,
+2026-12-02,Example Lease A,tank,WT,,water,4,2,,ft-in,,
+2026-12-02,Example Lease A,pressure,,,casing,,,118,psi,,
+2026-12-02,Example Lease A,pressure,,2,tubing,,,60,psi,,
+2026-12-03,Example Lease A,tank,T1,,oil,6,6,,ft-in,,
+2026-12-03,Example Lease A,tank,T2,,oil,10,0,,ft-in,,
+2026-12-03,Example Lease A,tank,WT,,water,4,4,,ft-in,,
+2026-12-03,Example Lease A,issue,,3,,,,,,,well 3 back on
+2026-12-03,Example Lease A,issue,,,,,,,,,gate latch broke on east side
+2026-12-04,Example Lease A,tank,T1,,oil,4,0,,ft-in,,
+2026-12-04,Example Lease A,tank,T2,,oil,2,4.5,,ft-in,,
+2026-12-04,Example Lease A,tank,WT,,water,4,6,,ft-in,,
+2026-12-04,Example Lease A,run_ticket,T2,,oil,,,110,bbl,40117,ran T2 ticket 40117 110 bbl
+2026-12-05,Example Lease A,tank,T1,,oil,4,3,,ft-in,,
+2026-12-05,Example Lease A,tank,T2,,oil,2,7.5,,ft-in,,
+2026-12-05,Example Lease A,tank,WT,,water,9,4,,ft-in,,
+2026-12-05,Example Lease A,pressure,,1,casing,,,121,psi,,
+2026-12-05,Example Lease A,issue,,,,,,,,,small leak at heater treater dump valve
